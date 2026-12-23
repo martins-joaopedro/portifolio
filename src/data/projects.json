@@ -12,8 +12,8 @@
       ],
       "status": 0,
       "results": [
-        "Desenvolvido dentro de um projeto de Iniciação Científica com foco em Bioinformática para apoiar o estudo de resistoma e mobiloma de Enterobacter spp..",
-        "O usuário pode alterar parãmetros e aplicar filtros sobre uma base de dados em JSON para visualizar agrupamentos genômicos."
+        "Desenvolvido dentro de um projeto de treinamento profissional com o intuito de ampliar as formas de estudar anatomia.",
+        "O usuário pode navegar pelos sistemas visualizando imagens de peças anatômicas e interagir com os alfinetes para obter ainda mais informações."
       ],
       "colors": ["#3652ab", "#d0d0d0", "#fff"],
       "github": "",
@@ -49,7 +49,7 @@
       ],
       "status": 1,
       "results": [
-        "Desenvolvido dentro de um projeto de Inicição Científica como forma de investigar e explorar dados microbianos de duas classes diferentes",
+        "Desenvolvido dentro de um projeto de Iniciação Científica como forma de investigar e explorar dados microbianos de duas classes diferentes",
         "Espera-se extrair features relevantes dos dados e obter métricas importantes para caracterização do dataset."
       ],
       "colors": ["#636cf4", "#fff", "#ee6549"],
@@ -67,8 +67,8 @@
       ],
       "status": 0,
       "results": [
-        "Desenvolvido como atividade da Semana da Biologia.",
-        "Aborda os principais conceitos de recuperação, tratamento, montagem e controle de qualidade de genomas microbianos de forma introdutória."
+        "Desenvolvido como atividade para ser ministrada durante um evento do Departamento de Biologia.",
+        "Aborda os principais conceitos de recuperação, tratamento, montagem e controle de qualidade de genomas microbianos de forma introdutória para apoiar os estudos de quem participou."
       ],
       "colors": ["#c744c7", "#33ba43", "#1e6d88"],
       "github": "",
