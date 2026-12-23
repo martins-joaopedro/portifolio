@@ -1,6 +1,5 @@
 import { Title } from "../../components/Title/index.jsx";
 import styles from "./styles.module.css";
-import profile from "../../assets/profile.png";
 
 let text = `Em constante busca por aprimoramento, sou um programador focado na resolução de problemas de forma proativa, com uma forte capacidade de aprendizado contínuo.
 Procuro por uma posição em que eu possa utilizar minhas habilidades técnicas e colaborar para o meu desenvolvimento e para o sucesso da equipe.`;
@@ -31,7 +30,7 @@ export const About = () => {
               <p>Desenvolvedor de Software | Pesquisador Iniciante em Bioinformática</p>
             </div>
           </div>
-          <img className={styles.avatar} src={profile} />
+          <img className={styles.avatar} src={"/assets/profile.png"} />
         </div>
 
         <div className={styles.navigations}>
