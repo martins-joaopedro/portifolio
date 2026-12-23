@@ -9,11 +9,11 @@ export const Personal = () => {
       <h2>Me conheça:</h2>
 
       <div className={styles.card}>
-        <h3>Minha especialidade:</h3>
-      <p>Possuo um perfil amplo, devido às experiências adiquiridas ao longo de diversos projetos na gradução. 
-          No desenvolvimento front-end, tenho habilidades com HTML, CSS, Javascript e React.js. Na pesquisa, 
-          conduzo análises de dados e atuo em Biologia Computacional, na qual venho me aprimorando com os 
-          conhecimentos de Machine Learning com Python e bibliotecas para processar dados genômicos. </p>
+        <h3>Minhas experiências:</h3>
+        <p>Possuo um perfil amplo, devido às experiências adiquiridas ao longo de diversos projetos na gradução. 
+            No desenvolvimento front-end, tenho habilidades com HTML, CSS, Javascript e React.js. Na pesquisa, 
+            conduzo análises de dados e atuo em Biologia Computacional, na qual venho me aprimorando com os 
+            conhecimentos de Machine Learning com Python e bibliotecas para processar dados genômicos. </p>
       </div>
 
       <div className={styles.card}>
