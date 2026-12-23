@@ -2,7 +2,7 @@
   "data": [
     {
       "name": "Atlas de Anatomia",
-      "image": "src/assets/atlas.png",
+      "image": "../../assets/atlas.png",
       "description": "Aplicação interativa para apoiar os estudos de anatomia",
       "tech": [
         { "value": "Desenvolvimento Front-end", "icon": "" },
@@ -21,7 +21,7 @@
     },
     {
       "name": "Genome Viewer",
-      "image": "src/assets/viewer.png",
+      "image": "../../assets/viewer.png",
       "description": "Aplicação para visualização e análise de dados genômicos ",
       "tech": [
         { "value": "Desenvolvimento Front-end", "icon": "" },
@@ -39,7 +39,7 @@
     },
     {
       "name": "Modelos de IA em Genômica Bacteriana",
-      "image": "src/assets/pls.png",
+      "image": "../../assets/pls.png",
       "description": "Aplicação de IA em dados em genômica bacteriana.",
       "tech": [
         { "value": "Inteligência Artificial", "icon": "" },
@@ -57,7 +57,7 @@
     },
     {
       "name": "Minicurso de Genômica Bacteriana",
-      "image": "src/assets/genomica.png",
+      "image": "../../assets/genomica.png",
       "description": "Estudo sobre etapas inicias de análise genômica",
       "tech": [
         { "value": "Bioinformática", "icon": "" },
@@ -76,7 +76,7 @@
     },
     {
       "name": "Modelo Hodgkin-Huxley",
-      "image": "src/assets/modelo1.png",
+      "image": "../../assets/modelo1.png",
       "description": "Estudo sobre modelagem computacional",
       "tech": [
         { "value": "Modelagem computacional", "icon": "" },

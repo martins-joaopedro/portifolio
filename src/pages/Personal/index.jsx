@@ -10,12 +10,15 @@ export const Personal = () => {
 
       <div className={styles.card}>
         <h3>Minha especialidade:</h3>
-        <p>Tenho maior experiência com desenvolvimento de interfaces front-end mas quis explorar também a pesquisa científica.</p>
+      <p>Possuo um perfil amplo, devido às experiências adiquiridas ao longo de diversos projetos na gradução. 
+          No desenvolvimento front-end, tenho habilidades com HTML, CSS, Javascript e React.js. Na pesquisa, 
+          conduzo análises de dados e atuo em Biologia Computacional, na qual venho me aprimorando com os 
+          conhecimentos de Machine Learning com Python e bibliotecas para processar dados genômicos. </p>
       </div>
 
       <div className={styles.card}>
         <h3>Fora das telas:</h3>
-        <p>você pode me encontrar lendo um livro, ouvindo alguma música ou cuidando das minhas plantas.</p>
+        <p>Você pode me encontrar lendo um livro, ouvindo alguma música ou cuidando das minhas plantas.</p>
       </div>
     </AboutSection>
   );
