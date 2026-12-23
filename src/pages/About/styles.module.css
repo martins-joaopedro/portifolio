@@ -1,9 +1,8 @@
 .container {
     scroll-snap-align: start;
     min-width: 100vw;
-    min-height: 200vh;
-    padding-top: 100px;
-    background-color: #1c1c1c;
+    padding: 100px 0;
+    background-color: #030d19;
     color: var(--txt);
 }
 
@@ -15,6 +14,13 @@ section {
     border-radius: 35px;
     position: relative;
     display: flex;
+}
+
+.Sections {
+    display: flex;
+    flex-direction: column;
+    margin-top: 25px;
+    gap: 25px;
 }
 
 .intro .title {

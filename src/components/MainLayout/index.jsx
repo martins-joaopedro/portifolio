@@ -10,8 +10,8 @@ export const MainLayout = ({ children }) => {
   const links = [
     /* { value:"Home", link: "#home", icon: <IoHome /> }, */
     { value: "Sobre mim", link: "#sobre", icon: <ImProfile /> },
-    { value: "Projetos", link: "#projetos", icon: <FaLaptopCode /> },
     { value: "Competências "},
+    { value: "Projetos", link: "#projetos", icon: <FaLaptopCode /> },
     { value: "Contato", link: "#contato", icon: <TiContacts /> },
   ];
 

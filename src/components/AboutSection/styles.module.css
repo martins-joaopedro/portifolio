@@ -1,0 +1,13 @@
+.container { 
+    width: clamp(300px, 95%, 1000px);
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    border: 1px solid #03011b0e;
+    background-color: #ffffff0e;
+    border-radius: 25px;
+    padding: 15px;
+}

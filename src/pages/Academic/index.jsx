@@ -1,10 +1,13 @@
 import styles from "./styles.module.css";
 import { data } from '../../data/academic.json'
+import { AboutSection } from "../../components/AboutSection";
 
 export const Academic = () => {
 
   return (
-    <div id="academic" className={styles.academic}>
+    <AboutSection>
+      <h2 id="academic">Minha trajetória acadêmica: </h2>
+
       <div className={styles.cardContainer}>
         {data.map(({ name, img, activity, description, date }) => (
           <div className={styles.card} key={name}>
@@ -20,6 +23,6 @@ export const Academic = () => {
           </div>
         ))}
       </div>
-    </div>
+    </AboutSection>
   );
 };

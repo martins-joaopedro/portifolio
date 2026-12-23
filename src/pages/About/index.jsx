@@ -27,7 +27,8 @@ export const About = () => {
           <div className={styles.title}>
             <div>
               <h1>João Pedro Martins Cruz</h1>
-              <h3>Desenvolvedor de Software</h3>
+              <h3>Graduando em Ciência da Computação</h3>
+              <p>Desenvolvedor de Software | Pesquisador Iniciante em Bioinformática</p>
             </div>
           </div>
           <img className={styles.avatar} src={profile} />
@@ -50,10 +51,6 @@ export const About = () => {
           <p>{text}</p>
           <div className={styles.buttonsArea}>
             <button>
-              <PiInstagramLogoLight />
-              Instagram
-            </button>
-            <button>
               <PiLinkedinLogoLight />
               Linkedin
             </button>
@@ -65,9 +62,12 @@ export const About = () => {
         </div>
       </section>
 
-      <Personal />
-      <Academic />
-      <Tech/>
+      <div className={styles.Sections}>
+        <Personal />
+        <Academic />
+        <Tech/>
+      </div>
+
     </div>
   );
 };

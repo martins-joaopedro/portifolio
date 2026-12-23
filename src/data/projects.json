@@ -1,10 +1,30 @@
 {
   "data": [
     {
-      "name": "Genome Viewer",
-      "image": "src/assets/bookself.png",
-      "description": "Aplicação como apoio para investigação de dados genômicos ",
+      "name": "Atlas de Anatomia",
+      "image": "src/assets/atlas.png",
+      "description": "Aplicação interativa para apoiar os estudos de anatomia",
       "tech": [
+        { "value": "Desenvolvimento Front-end", "icon": "" },
+        { "value": "Javascript", "icon": "" },
+        { "value": "HTML", "icon": "" },
+        { "value": "CSS", "icon": "" }
+      ],
+      "status": 0,
+      "results": [
+        "Desenvolvido dentro de um projeto de Iniciação Científica com foco em Bioinformática para apoiar o estudo de resistoma e mobiloma de Enterobacter spp..",
+        "O usuário pode alterar parãmetros e aplicar filtros sobre uma base de dados em JSON para visualizar agrupamentos genômicos."
+      ],
+      "colors": ["#3652ab", "#d0d0d0", "#fff"],
+      "github": "",
+      "deploy": "https://atlas.anatomia.ufjf.br/#home"
+    },
+    {
+      "name": "Genome Viewer",
+      "image": "src/assets/viewer.png",
+      "description": "Aplicação para visualização e análise de dados genômicos ",
+      "tech": [
+        { "value": "Desenvolvimento Front-end", "icon": "" },
         { "value": "React", "icon": "" },
         { "value": "React Charts 2", "icon": "" }
       ],
@@ -13,26 +33,65 @@
         "Desenvolvido dentro de um projeto de Iniciação Científica com foco em Bioinformática para apoiar o estudo de resistoma e mobiloma de Enterobacter spp..",
         "O usuário pode alterar parãmetros e aplicar filtros sobre uma base de dados em JSON para visualizar agrupamentos genômicos."
       ],
-      "colors": ["#51ABB4", "#7CA9AD", "#878787"],
+      "colors": ["#85a4b0", "#e98769", "#f9ca67"],
       "github": "",
-      "deploy": ""
+      "deploy": "https://genome-viewer.vercel.app/"
     },
     {
-      "name": "BookSelf",
-      "image": "src/assets/bookself.png",
-      "description": "Aplicação para gerenciamento pessoal de livros",
+      "name": "Modelos de IA em Genômica Bacteriana",
+      "image": "src/assets/pls.png",
+      "description": "Aplicação de IA em dados em genômica bacteriana.",
       "tech": [
-        { "value": "Java", "icon": "" },
-        { "value": "Swing", "icon": "" }
+        { "value": "Inteligência Artificial", "icon": "" },
+        { "value": "Bioinformática", "icon": "" },
+        { "value": "Python", "icon": "" },
+        { "value": "Scikit-learn", "icon": "" }
+      ],
+      "status": 1,
+      "results": [
+        "Desenvolvido em equipe como uma atividade para a disciplina de Programação Orientada a Objetos.",
+        "Com essa Interface Swing, O usuário pode manter sua coleção, adicionar avaliações e ler as de outros usuários, enquanto o administrador pode gerenciar as avaliações e o acervo de livros."
+      ],
+      "colors": ["#636cf4", "#fff", "#ee6549"],
+      "github": ""
+    },
+    {
+      "name": "Minicurso de Genômica Bacteriana",
+      "image": "src/assets/genomica.png",
+      "description": "Estudo sobre etapas inicias de análise genômica",
+      "tech": [
+        { "value": "Bioinformática", "icon": "" },
+        { "value": "Colab", "icon": "" },
+        { "value": "Python", "icon": "" },
+        { "value": "Micromamba", "icon": "" }
       ],
       "status": 0,
       "results": [
         "Desenvolvido em equipe como uma atividade para a disciplina de Programação Orientada a Objetos.",
         "Com essa Interface Swing, O usuário pode manter sua coleção, adicionar avaliações e ler as de outros usuários, enquanto o administrador pode gerenciar as avaliações e o acervo de livros."
       ],
-      "colors": ["#add7e5", "#3f18af", "#43a3e0"],
+      "colors": ["#c744c7", "#33ba43", "#1e6d88"],
       "github": "",
-      "deploy": ""
+      "deploy": "https://colab.research.google.com/drive/1ueYR_M2vZATDJuZ0MilCBHU-5_7Nohas?usp=sharing"
+    },
+    {
+      "name": "Modelo Hodgkin-Huxley",
+      "image": "src/assets/modelo1.png",
+      "description": "Estudo sobre modelagem computacional",
+      "tech": [
+        { "value": "Modelagem computacional", "icon": "" },
+        { "value": "Métodos Numéricos", "icon": "" },
+        { "value": "Python", "icon": "" }
+      ],
+      "status": 0,
+      "results": [
+        "Desenvolvido em dupla como uma atividade para a disciplina de Análise Numérica.",
+        "O objetivo foi estudar de forma comparativa diferentes métodos numéricos para solucionar um problema complexo de modelagem computacional.",
+        "Foi possível entender o funcionamento, limitações e custo computacional dos diversos métodos estudados."
+      ],
+      "colors": ["#e35a3e", "#8b7bc1", "#daf0f8"],
+      "github": "",
+      "deploy": "https://colab.research.google.com/drive/12sE9dUSVZ2-496ckO5lTqc___5ssAoUp?usp=sharing"
     }
   ]
 }

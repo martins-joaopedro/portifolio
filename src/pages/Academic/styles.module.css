@@ -1,17 +1,10 @@
-.academic {
-    --academicWidth: clamp(300px, 95%, 1000px); 
-    width: var(--academicWidth);
-    margin: auto;
-    margin-top: 100px;
-}
-
 .cardContainer {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 10px;
 }
 
-.academic img {
+.card img {
     width: 35%;
     aspect-ratio: 1;
     object-fit: cover;
@@ -19,7 +12,7 @@
     filter: brightness(0.7) saturate(1.2) grayscale(0.2);
 }
 
-.academic .card {
+.card {
     padding: 15px;
     border-radius: 35px;
     background: var(--bg-dark);
@@ -27,20 +20,20 @@
     flex-direction: column;
 }
 
-.academic .card h3 {
+.card h3 {
     font-weight: bold;
 }
 
-.academic .card p {
+.card p {
     font-size: 0.85rem;
     margin: 8px 0;
 }
 
-.academic .card small {
+.card small {
     align-self: flex-end;
 }
 
-.academic .header {
+.header {
     margin: 10px 0;
     display: flex;
     gap: 15px;

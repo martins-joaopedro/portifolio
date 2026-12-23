@@ -10,6 +10,7 @@ import { FaReact } from "react-icons/fa";
 import { MdOutlineCss } from "react-icons/md";
 import { IoLogoCss3 } from "react-icons/io";
 import { IoLogoPython } from "react-icons/io5";
+import { AboutSection } from '../../components/AboutSection';
 
 export const Tech = () => {
 
@@ -50,9 +51,9 @@ export const Tech = () => {
     ]
 
   return (
-    <div className={styles.container} id='skills'>
+    <AboutSection className={styles.container}>
 
-        <h3>Algumas das tecnologias com as quais já trabalhei:</h3>
+        <h3 id='skills'>Algumas das tecnologias com as quais já trabalhei:</h3>
 
         <div className={styles.techList}>
             { data.map(({name, icon}, i) => (
@@ -65,6 +66,6 @@ export const Tech = () => {
                 </div>
             ))}
         </div>
-    </div>
+    </AboutSection>
   )
 }
